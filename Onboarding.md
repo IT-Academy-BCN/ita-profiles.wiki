@@ -1,1 +1,1 @@
-Pegar el archivo de onboarding
+- Que hace la Action de Github cuando se hace merge de un PR?
