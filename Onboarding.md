@@ -15,7 +15,7 @@ _*Sprint review*: En éstas reuniones presentamos lo que hemos logrado a lo larg
 _*Sprint retrospective*: La más importante para la mejora continua, el sprint retrospective es una reunión en la que hacemos una lluvia de ideas para mejorar el rendimiento del próximo sprint._
 
 ### - De qué va Proyecto? 
-_El Proyecto de PHP + React (en adelante "Proyecto") de IT Academy realmente va sobre vosotros, los miembros del equipo. En Proyecto, tratamos de crear un ambiente propicio para que todo lo que habéis aprendido en el curso de especialización tenga una "puesta en práctica" de dichos conocimientos en una simulación de como vendría a ser dentro de una empresa real. Así, las metodologías empleadas en el proyecto y la comunicación entre vuestros compañeros pasa a ser un valor adicional a vuestra experiencia.
+_El Proyecto de PHP + React (en adelante "Proyecto") de IT Academy realmente va sobre vosotros, los miembros del equipo. En Proyecto, tratamos de crear un ambiente propicio para que todo lo que habéis aprendido en el curso de especialización tenga una "puesta en práctica" de dichos conocimientos en una simulación de como vendría a ser dentro de una empresa real. Así, las metodologías empleadas en el proyecto y la comunicación entre vuestros compañeros pasa a ser un valor adicional a vuestra experiencia._
 
 ### - Que hace la Action de Github cuando se hace merge de un PR?
 
