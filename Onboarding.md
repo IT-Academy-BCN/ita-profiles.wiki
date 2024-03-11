@@ -8,8 +8,11 @@ _En proyecto utilizamos un Scrum clásico para trabajar, donde la estructura es 
 
 _Como usuarios de la metodología Scrum hacemos éstas reuniones:_
 
-_Sprint planning: En ésta reunión establecemos nuestro próximo objetivo como equipo dentro del objetivo general y decidimos las tareas_
-_Daily meeting: Son reuniones de 15-20 minutos en las que comprobamos el estado del equipo (tareas bloqueadas, dudas...)_
-_Sprint review: En éstas reuniones presentamos lo que hemos logrado a lo largo del sprint_
-_Sprint retrospective: La más importante para la mejora continua, el sprint retrospective es una reunión en la que hacemos una lluvia de ideas para mejorar para el próximo sprint._
+_*Sprint planning*: En ésta reunión establecemos nuestro próximo objetivo como equipo dentro del objetivo general y decidimos las tareas_
+
+_*Daily meeting*: Son reuniones de 15-20 minutos en las que comprobamos el estado del equipo (tareas bloqueadas, dudas...)_
+
+_*Sprint review*: En éstas reuniones presentamos lo que hemos logrado a lo largo del sprint_
+
+_*Sprint retrospective*: La más importante para la mejora continua, el sprint retrospective es una reunión en la que hacemos una lluvia de ideas para mejorar para el próximo sprint._
 
