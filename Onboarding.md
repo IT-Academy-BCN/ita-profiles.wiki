@@ -4,12 +4,12 @@ _Cuando hacemos merge de una PR en github desde backend, la action va a lanzar t
 
 - Qué metodología utilizamos para trabajar en equipo?
 
-_En proyecto utilizamos un Scrum clásico para trabajar, donde la estructura es plana (no hay jefes), las observaciones de todos los compañeros valen lo mismo y votamos las opciones democráticamente para consensuar decisiones.
+_En proyecto utilizamos un Scrum clásico para trabajar, donde la estructura es plana (no hay jefes), las observaciones de todos los compañeros valen lo mismo y votamos las opciones democráticamente para consensuar decisiones._
 
-_Como usuarios de la metodología Scrum hacemos éstas reuniones:
+_Como usuarios de la metodología Scrum hacemos éstas reuniones:_
 
-_Sprint planning: En ésta reunión establecemos nuestro próximo objetivo como equipo dentro del objetivo general y decidimos las tareas
-_Daily meeting: Son reuniones de 15-20 minutos en las que comprobamos el estado del equipo (tareas bloqueadas, dudas...)
-_Sprint review: En éstas reuniones presentamos lo que hemos logrado a lo largo del sprint
-_Sprint retrospective: La más importante para la mejora continua, el sprint retrospective es una reunión en la que hacemos una lluvia de ideas para mejorar para el próximo sprint.
+_Sprint planning: En ésta reunión establecemos nuestro próximo objetivo como equipo dentro del objetivo general y decidimos las tareas_
+_Daily meeting: Son reuniones de 15-20 minutos en las que comprobamos el estado del equipo (tareas bloqueadas, dudas...)_
+_Sprint review: En éstas reuniones presentamos lo que hemos logrado a lo largo del sprint_
+_Sprint retrospective: La más importante para la mejora continua, el sprint retrospective es una reunión en la que hacemos una lluvia de ideas para mejorar para el próximo sprint._
 
