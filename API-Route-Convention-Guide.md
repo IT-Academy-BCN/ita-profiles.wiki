@@ -1,1 +1,1 @@
-# API Route Convention Guide
+In this article we want to provide an overview of the importance of consistent API route design.
