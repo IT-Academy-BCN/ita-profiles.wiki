@@ -1,1 +1,2 @@
-In this article we want to provide an overview of the importance of consistent API route design.
+## Introduction
+This guide outlines the conventions and best practices for designing API routes, ensuring that all team members adhere to a standardized approach.
