@@ -59,7 +59,9 @@ Provide meaningful error messages and use standard HTTP status codes to indicate
 ## Relevant Links
 
 https://swagger.io/blog/api-design/the-importance-of-standardized-api-design/
+
 https://blog.postman.com/the-5-dimensions-of-api-consistency/
+
 https://blog.stoplight.io/people-will-love-your-consistent-api-design
 
 
