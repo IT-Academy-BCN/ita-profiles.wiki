@@ -29,19 +29,27 @@ Organize routes hierarchically to reflect relationships between resources. For e
 
 ### Consistent Parameter Naming
 Use consistent naming for parameters across different routes. For example, use {studentId} consistently in all routes involving student identification:
-Route::prefix('student/{studentId}/resume')->group(function () {
+
+    Route::prefix('student/{studentId}/resume')->group(function () {
+
     Route::get('detail', StudentDetailController::class)->name('student.details');
+
     // Other routes...
-});
+
+    });
 
 
 ### Examples of Well-Formatted API Routes
-Route::get('/students', StudentListController::class)->name('students.list');
-Route::prefix('/students/{studentId}/resume')->group(function () {
+
+    Route::get('/students', StudentListController::class)->name('students.list');
+
+    Route::prefix('/students/{studentId}/resume')->group(function () {
+
     Route::get('/details', StudentDetailController::class)->name('student.details');
+
     Route::get('/projects', StudentProjectsDetailController::class)->name('student.projects');
     // Additional nested routes...
-});
+    });
 
 ## Best Practices
 
