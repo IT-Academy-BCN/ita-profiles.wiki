@@ -55,3 +55,11 @@ Implement secure authentication methods to protect your API. Use token-based aut
 Provide meaningful error messages and use standard HTTP status codes to indicate the success or failure of an API request. 
 
 
+
+##Relevant Links
+https://swagger.io/blog/api-design/the-importance-of-standardized-api-design/
+https://blog.postman.com/the-5-dimensions-of-api-consistency/
+https://blog.stoplight.io/people-will-love-your-consistent-api-design
+
+
+
