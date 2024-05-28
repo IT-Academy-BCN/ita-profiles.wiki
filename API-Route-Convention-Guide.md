@@ -1,11 +1,9 @@
 ## Introduction
 This guide outlines the conventions and best practices for designing API routes, ensuring that all team members adhere to a standardized approach.
 
-## The Importance of Consistent API Route Design
+## Why Consistent API Route Design Matters
 
 Consistent API route design is crucial for maintaining a seamless and efficient development process. Well-structured and standardized routes enhance the developer experience, improve code maintainability, and ensure scalability. This article outlines the importance of consistency, provides clear guidelines for API route structure, and highlights best practices.
-
-## Why Consistent API Route Design Matters
 
 ### Enhanced Developer Experience
 Developers benefit from quickly understanding and navigating the API when routes follow familiar patterns. This reduces the learning curve, allowing developers to spend more time building features rather than deciphering routes.
