@@ -11,7 +11,7 @@ Consistent API route design is crucial for maintaining a seamless and efficient 
 Developers benefit from quickly understanding and navigating the API when routes follow familiar patterns. This reduces the learning curve, allowing developers to spend more time building features rather than deciphering routes.
 
 ### Improved Maintainability
-A predictable API design leads to better code maintainability. When routes adhere to a standardized pattern, adding new features or modifying existing ones becomes straightforward. This reduces the risk of errors and inconsistencies in the codebase.
+A predictable API design leads to better code maintainability. When routes adhere to a standardized pattern, adding new features or modifying existing ones becomes straightforward. This reduces the risk of errors and inconsistencies in the code.
 
 ### Scalability
 A well-structured API is crucial for scalability. As the application grows, it can easily accommodate new endpoints and services without becoming unwieldy. This predictability supports smoother integrations and facilitates future expansions.
