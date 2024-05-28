@@ -57,7 +57,7 @@ Use consistent naming for parameters across different routes. For example, use {
 Use versioning in your API to manage changes and updates without breaking existing functionality. For example, prepend routes with the version number: /v1/students, /v2/students.
 
 ### Authentication
-Implement secure authentication methods to protect your API. Use token-based authentication (e.g., OAuth) to ensure that only authorized users can access certain endpoints.
+Implement secure authentication methods to protect your API. Use token-based authentication (e.g. OAuth) to ensure that only authorized users can access certain endpoints.
 
 ### Utilizing Prefixes
 Using prefixes in API routes helps in organizing endpoints logically and hierarchically. Prefixes group related endpoints together, making the API easier to navigate and understand. This practice also helps in managing versioning and authorization, enhancing the overall API structure and usability​ 
