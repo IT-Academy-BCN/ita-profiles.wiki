@@ -27,7 +27,7 @@ Organize routes hierarchically to reflect relationships between resources. For e
 
 
 ### Consistent Parameter Naming
-Use consistent naming for parameters across different routes. For example, use {studentId} consistently in all routes involving student identification:
+Use consistent naming for parameters across different routes. For example, use {studentId} consistently in all routes involving student identification. Additionally, the order of parameters in the route should reflect the logical hierarchy of the resources. For example, placing resume after {studentId} makes sense because the resume is a resource that belongs to a specific student.
 
     Route::prefix('student/{studentId}/resume')->group(function () {
         Route::get('detail', StudentDetailController::class)->name('student.details');
