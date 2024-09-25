@@ -1,12 +1,14 @@
-# Eloquent Model Conventions
+# Getting Started
 
-## Table Names
+## Eloquent Model Conventions
+
+### Table Names
 
 By convention, the "snake case", plural name of the class will be used as the table name unless another name is explicitly specified. So, in this case, Eloquent will assume the Flight model stores records in the flights table, while an AirTrafficController model would store records in an air_traffic_controllers table.
 
 If your model's corresponding database table does not fit this convention, you may manually specify the model's table name by defining a table property on the model.
 
-## Primary Keys
+### Primary Keys
 
 Eloquent will also assume that each model's corresponding database table has a primary key column named id.
 
