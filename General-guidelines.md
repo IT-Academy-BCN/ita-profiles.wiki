@@ -5,6 +5,9 @@ That's all!
 
 # Naming conventions
 
+Follow [PSR standards](https://www.php-fig.org/psr/psr-12/).
+
+Also, follow naming conventions accepted by Laravel community:
 What|How|Good|Bad
 ----|---|----|---
 Controller|singular|ArticleController|ArticlesController
