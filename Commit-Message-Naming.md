@@ -6,11 +6,12 @@ The Conventional Commits specification is a lightweight convention on top of com
 
 The commit message should be structured as follows:
 
-<type>[optional scope]: <description>
+`<type>[optional scope]: <description>`
 
-[optional body]
+`[optional body]`
 
-[optional footer(s)]
+`[optional footer(s)]`
+
 The commit contains the following structural elements, to communicate intent to the consumers of your library:
 
 1. fix: a commit of the type fix patches a bug in your codebase (this correlates with [PATCH](http://semver.org/#summary) in Semantic Versioning).
