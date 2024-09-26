@@ -1,4 +1,4 @@
-# Coding style
+# Coding Style
 Follow [PSR standards](https://www.php-fig.org/psr/psr-12/).
 
 # Comments
