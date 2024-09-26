@@ -1,3 +1,6 @@
+# Coding style
+Follow [PSR standards](https://www.php-fig.org/psr/psr-12/).
+
 # Comments
 
 We don't comment the code as we assume it's self explanatory.
@@ -5,9 +8,7 @@ That's all!
 
 # Naming conventions
 
-Follow [PSR standards](https://www.php-fig.org/psr/psr-12/).
-
-Also, follow naming conventions accepted by Laravel community:
+Follow naming conventions accepted by Laravel community:
 What|How|Good|Bad
 ----|---|----|---
 Controller|singular|ArticleController|~~ArticlesController~~
